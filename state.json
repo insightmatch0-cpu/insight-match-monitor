@@ -9,13 +9,18 @@
  "api_quota": {
   "remaining": 99,
   "limit": 100,
-  "at": "2026-12-19T15:10:27.461683+00:00"
+  "at": "2026-12-19T15:20:28.693614+00:00"
  },
  "delivery": {
-  "at": "2026-12-19T09:30:14.972098+00:00",
-  "delivered": 2,
+  "at": "2026-12-19T15:20:30.756442+00:00",
+  "delivered": 1,
   "total": 2,
-  "failed": []
+  "failed": [
+   {
+    "id": "…8849",
+    "reason": "تعذّر الاتصال بتيليجرام: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+   }
+  ]
  },
  "api_alerts": {
   "quota_low": {
@@ -119,8 +124,8 @@
    "count": 4
   },
   "plan": {
-   "last": "2026-12-19T09:10:30.357231+00:00",
-   "count": 376
+   "last": "2026-12-19T15:20:31.191200+00:00",
+   "count": 377
   },
   "reminder:xg_shadow_verdict:2026-09-15": {
    "last": "2026-09-15T18:20:35.942357+00:00",
@@ -163,8 +168,8 @@
    "count": 4
   },
   "delivery_…8849": {
-   "last": "2026-11-30T14:08:07.622041+00:00",
-   "count": 1
+   "last": "2026-12-19T15:20:31.190428+00:00",
+   "count": 2
   }
  },
  "deadman": {
