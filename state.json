@@ -12,10 +12,15 @@
   "at": "2026-12-30T08:50:27.246890+00:00"
  },
  "delivery": {
-  "at": "2026-12-30T08:00:40.273775+00:00",
-  "delivered": 2,
+  "at": "2026-12-30T09:00:39.381978+00:00",
+  "delivered": 1,
   "total": 2,
-  "failed": []
+  "failed": [
+   {
+    "id": "…4915",
+    "reason": "تعذّر الاتصال بتيليجرام: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+   }
+  ]
  },
  "api_alerts": {
   "quota_low": {
@@ -168,7 +173,7 @@
   }
  },
  "deadman": {
-  "alerted_for": "2026-12-29"
+  "alerted_for": "2026-12-30"
  },
  "load_shed": {
   "days": 6,
